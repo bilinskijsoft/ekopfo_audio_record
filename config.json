@@ -1,0 +1,10 @@
+{
+  "output_dir": "С:\\",
+  "sample_rate": 44100,
+  "channels": 1,
+  "device_index": 0,
+  "device_name": "Microsoft Sound Mapper - Input",
+  "mp3_bitrate": "192k",
+  "enable_processing": false,
+  "keep_temp_wav": false
+}
